@@ -22,20 +22,20 @@ function Calculator(){
     }
     else if(val === "√x"){
         try {
-            setData(Math.sqrt(parseFloat(data).toString()));
+            setData(Math.sqrt(parseFloat(data)).toString());
         } catch {
             setData("Error");
         }
     }
     else if(val === "x²"){
         try {
-            setData(Math.pow(parseInt(data),2).toString());
+            setData(Math.pow(parseFloat(data),2).toString());
         } catch {
             setData("Error");
         }
     }else if(val === "1/x"){
         try {
-            setData(1/(parseFloat(data).toString()));
+            setData((1/parseFloat(data)).toString());
         } catch{
             setData("Error");
         }
@@ -70,7 +70,7 @@ return(
          <button className="box" onClick={getValue} value="+">+</button>
          <button className="box" onClick={getValue} value="-">-</button>
 
-         <button className="box" onClick={getValue} value="√x;x">√x</button>
+         <button className="box" onClick={getValue} value="√x">√x</button>
          <button className="box" onClick={getValue} value="x²">x²</button>
          <button className="box" onClick={getValue} value="1/x">1/x</button>
          <button className="box" onClick={getValue} value="(">(</button>
